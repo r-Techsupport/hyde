@@ -17,7 +17,7 @@ clap = { version = "4.6.1", features = ["derive"] }
 color-eyre = "0.6.5"
 dotenvy = "0.15.7"
 fs-err = { version = "3.3.0", features = ["tokio"] }
-git2 = { version = "0.21.0", features = ["https"] }
+git2 = { version = "0.22.0", features = ["https"] }
 jiff = "0.2.29"
 jsonwebtoken = { version = "11.0.0", features = ["rust_crypto"] }
 rand = "0.10.2"
